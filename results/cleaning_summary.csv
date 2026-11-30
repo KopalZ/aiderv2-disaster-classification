@@ -1,0 +1,39 @@
+split,class_label,action,cleaning_reason,file_count
+Test,Earthquake,kept,unique_image,239
+Test,Fire,kept,unique_image,436
+Test,Flood,kept,unique_image,496
+Test,Flood,kept,retained_highest_priority_copy (Test),6
+Test,Normal,kept,unique_image,477
+Train,Earthquake,kept,unique_image,1927
+Train,Fire,kept,unique_image,3509
+Train,Flood,kept,unique_image,4011
+Train,Flood,kept,retained_highest_priority_copy (Train),20
+Train,Flood,removed_duplicate,removed_cross_split_leakage_kept_in_Val,6
+Train,Flood,removed_duplicate,removed_cross_split_leakage_kept_in_Test,5
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2470.png,2
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2364.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2380.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2391.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2411.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2423.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2473.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2529.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2594.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2601.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2605.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2652.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2655.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2657.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2731.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2823.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2867.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_2898.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_3019.png,1
+Train,Flood,removed_duplicate,removed_within_split_duplicate_kept_image_3056.png,1
+Train,Normal,kept,unique_image,3900
+Val,Earthquake,kept,unique_image,239
+Val,Fire,kept,unique_image,439
+Val,Flood,kept,unique_image,498
+Val,Flood,kept,retained_highest_priority_copy (Val),6
+Val,Flood,removed_duplicate,removed_cross_split_leakage_kept_in_Test,1
+Val,Normal,kept,unique_image,487

@@ -1,0 +1,13 @@
+split,class_label,before_count,removed_count,after_count,after_pct_within_split,after_pct_overall
+Train,Earthquake,1927,0,1927,14.42,11.55
+Train,Fire,3509,0,3509,26.25,21.02
+Train,Flood,4063,32,4031,30.16,24.15
+Train,Normal,3900,0,3900,29.18,23.37
+Val,Earthquake,239,0,239,14.32,1.43
+Val,Fire,439,0,439,26.3,2.63
+Val,Flood,505,1,504,30.2,3.02
+Val,Normal,487,0,487,29.18,2.92
+Test,Earthquake,239,0,239,14.45,1.43
+Test,Fire,436,0,436,26.36,2.61
+Test,Flood,502,0,502,30.35,3.01
+Test,Normal,477,0,477,28.84,2.86

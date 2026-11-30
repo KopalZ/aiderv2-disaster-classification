@@ -1,0 +1,33 @@
+duplicate_group_id,sha256,group_size,redundant_instances,scope,splits_present,classes_present,has_label_conflict,train_count,val_count,test_count,filenames
+DUP_0001,020717cdce964e9478b0ddb6471ec221ef485b0d37619c16f4a69e5001e4c368,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2411.png; Train/Train/Flood/image_2422.png
+DUP_0002,052dbcf4aba09fb041944d6151b82701ad0bbf4766a1b84d330c332537ae2188,2,1,cross_split,Val-Train,Flood,False,1,1,0,Train/Train/Flood/image_2600.png; Val/Val/Flood/image_303.png
+DUP_0003,13a585fdf1c3febfddb8caadb8286321a042f83c8a8e74cbb77c972faa29ac41,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2898.png; Train/Train/Flood/image_2906.png
+DUP_0004,1a8411e70b8f4ddab9dac7a2f15fb11d0a01ae77b3a2aa5b2c6ef40dd78f2135,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2473.png; Train/Train/Flood/image_2483.png
+DUP_0005,2b2de24a7853e1a94838ad7caee7a08bc4a074761d8c0f9b682f11d80b7fc44d,2,1,cross_split,Val-Train,Flood,False,1,1,0,Train/Train/Flood/image_2849.png; Val/Val/Flood/image_292.png
+DUP_0006,33eedd2565990b88c4b539cec2a1ce8fdd7aed4e4fd372246d9569cf4a1f0a91,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2594.png; Train/Train/Flood/image_2663.png
+DUP_0007,3c5003e0300c2fb6a0b59548ca2af1aab2012057fe86211cf66ab29988464da2,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2605.png; Train/Train/Flood/image_2633.png
+DUP_0008,42d3a803b179b12e5b0859325993494232b932aefd333d98eee5b9e7a54fd32b,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_3056.png; Train/Train/Flood/image_3132.png
+DUP_0009,43c2ead358f9115927f344888445e0930603f9b7a4a47873a6d8da1ee308c458,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2657.png; Train/Train/Flood/image_2851.png
+DUP_0010,46ab3d2b082fbb0b39db7d9c97e2f1f5e39e83f47e43d2fdf41427959086bec0,3,2,within_split,Train,Flood,False,3,0,0,Train/Train/Flood/image_2470.png; Train/Train/Flood/image_2626.png; Train/Train/Flood/image_2685.png
+DUP_0011,46ead3bc3af800fa0cc4224b5449c96fa1c92f7a7f38a19b8cf114c80d0aa8e2,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2601.png; Train/Train/Flood/image_2979.png
+DUP_0012,4f1ef914c8cd91e80296b051d41206c0d39fe088fd032c59084cd378e2da8b8d,2,1,cross_split,Val-Train,Flood,False,1,1,0,Train/Train/Flood/image_2456.png; Val/Val/Flood/image_319.png
+DUP_0013,51d3ccc62c90122d186bc376cca3f49f9d262853c4afda2625dd4597b4ac41b7,2,1,cross_split,Val-Train,Flood,False,1,1,0,Train/Train/Flood/image_2384.png; Val/Val/Flood/image_327.png
+DUP_0014,5578c5f66ad9279cf5a1134266f31472a71214637f76ae6829f5132c5e37d7d5,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2529.png; Train/Train/Flood/image_3046.png
+DUP_0015,59b8c2ea741a05387927eb041e8b7eb6db5f5a69af8bb4a31fb762d5775c4312,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2391.png; Train/Train/Flood/image_2816.png
+DUP_0016,5bb2216509dae8e030b2f5b1e81ab58fc75743e6406ff8f1adea5678ec01d6ec,2,1,cross_split,Test-Train,Flood,False,1,0,1,Train/Train/Flood/image_2904.png; Test/Test/Flood/image_331.png
+DUP_0017,70654029e353fc2991a2f909170c8c58af4883c7864383c0ee681eb64d4db0aa,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2823.png; Train/Train/Flood/image_2892.png
+DUP_0018,70d3b24ca159e98f8373de89bb0c66dc94e572e9e608fb6fadc20b43d1f02ac4,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2652.png; Train/Train/Flood/image_2738.png
+DUP_0019,790a03568956445f1c3738355bc996dd8becac149b0df0a489c7a707b6f44361,2,1,cross_split,Test-Train,Flood,False,1,0,1,Train/Train/Flood/image_2447.png; Test/Test/Flood/image_274.png
+DUP_0020,89fa516638b1956ac1b2fde47f0cf36e0a4f75b9db489f58e83b8d12210f1162,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2731.png; Train/Train/Flood/image_2840.png
+DUP_0021,8b93fde7377e02be72d6f33d5655e3623ca82e1fba1c0e4bb9954a641c1dafb3,2,1,cross_split,Val-Train,Flood,False,1,1,0,Train/Train/Flood/image_3105.png; Val/Val/Flood/image_294.png
+DUP_0022,9883e1d7149f4c17de1570e3200f29390391522514e1fa5f8d855fde76a938a6,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2867.png; Train/Train/Flood/image_2900.png
+DUP_0023,a69d0d9c0f7094c7fe33152b369131287833ed406156a80c342e587ba121b0ce,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2423.png; Train/Train/Flood/image_2432.png
+DUP_0024,b3de48277560742bcd77b78175fa4c29c1e596ed14e7f950698aa04ec905d105,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2380.png; Train/Train/Flood/image_3091.png
+DUP_0025,bfa149dc9deb5dd7e29e0ca9a6e641b21dbad5f962e6446aae13b45913e5ca2a,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2655.png; Train/Train/Flood/image_2754.png
+DUP_0026,c615fa340593972315644b57669bc9eacd9e77bb5e4adccb0f08958a989b4d54,2,1,cross_split,Test-Val,Flood,False,0,1,1,Val/Val/Flood/image_331.png; Test/Test/Flood/image_402.png
+DUP_0027,ce9a18f31ec8865609e1941acca1ebc1d8bd580399e5f171c3184fb113e227ec,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_3019.png; Train/Train/Flood/image_3148.png
+DUP_0028,d2c61466ad67ee3b95c11c319a048f6ddb0403e3fe30a5e231cbdbd304b0fa0d,2,1,cross_split,Test-Train,Flood,False,1,0,1,Train/Train/Flood/image_2535.png; Test/Test/Flood/image_343.png
+DUP_0029,d8c200fc41146ab1db1925878345512900922aa493d2fa8c5ea83351c5ca5a35,2,1,within_split,Train,Flood,False,2,0,0,Train/Train/Flood/image_2364.png; Train/Train/Flood/image_2896.png
+DUP_0030,e6c29e0b847fb73715b6c786b98b580c5717daa321e7d7282cee3e88ab2d1d09,2,1,cross_split,Test-Train,Flood,False,1,0,1,Train/Train/Flood/image_2826.png; Test/Test/Flood/image_347.png
+DUP_0031,f19ccdfff41a9fdcdb358825f6553f060680731099a7ef1dcb9dd44f61bda29b,2,1,cross_split,Val-Train,Flood,False,1,1,0,Train/Train/Flood/image_2395.png; Val/Val/Flood/image_372.png
+DUP_0032,f21891d36236e8b69bee15708c84bdbc34fdc3bb8034156536e416560be50605,2,1,cross_split,Test-Train,Flood,False,1,0,1,Train/Train/Flood/image_2370.png; Test/Test/Flood/image_334.png

@@ -1,0 +1,25 @@
+exp_id,architecture,regime,class_label,precision,recall,f1_score,support
+resnet50_feature_extraction,ResNet-50,Feature Extraction,Earthquake,0.934783,0.899582,0.916844,239
+resnet50_feature_extraction,ResNet-50,Feature Extraction,Fire,0.985948,0.965596,0.975666,436
+resnet50_feature_extraction,ResNet-50,Feature Extraction,Flood,0.956175,0.956175,0.956175,502
+resnet50_feature_extraction,ResNet-50,Feature Extraction,Normal,0.915152,0.949686,0.932099,477
+resnet50_fine_tuning,ResNet-50,Fine-Tuning,Earthquake,0.950226,0.878661,0.913043,239
+resnet50_fine_tuning,ResNet-50,Fine-Tuning,Fire,0.988208,0.961009,0.974419,436
+resnet50_fine_tuning,ResNet-50,Fine-Tuning,Flood,0.96822,0.910359,0.938398,502
+resnet50_fine_tuning,ResNet-50,Fine-Tuning,Normal,0.865922,0.974843,0.91716,477
+efficientnet_b0_feature_extraction,EfficientNet-B0,Feature Extraction,Earthquake,0.873984,0.899582,0.886598,239
+efficientnet_b0_feature_extraction,EfficientNet-B0,Feature Extraction,Fire,0.974478,0.963303,0.968858,436
+efficientnet_b0_feature_extraction,EfficientNet-B0,Feature Extraction,Flood,0.930417,0.932271,0.931343,502
+efficientnet_b0_feature_extraction,EfficientNet-B0,Feature Extraction,Normal,0.909283,0.903564,0.906414,477
+efficientnet_b0_fine_tuning,EfficientNet-B0,Fine-Tuning,Earthquake,0.947598,0.90795,0.92735,239
+efficientnet_b0_fine_tuning,EfficientNet-B0,Fine-Tuning,Fire,0.986014,0.970183,0.978035,436
+efficientnet_b0_fine_tuning,EfficientNet-B0,Fine-Tuning,Flood,0.943137,0.958167,0.950593,502
+efficientnet_b0_fine_tuning,EfficientNet-B0,Fine-Tuning,Normal,0.934156,0.951782,0.942887,477
+vit_b16_feature_extraction,ViT-B/16,Feature Extraction,Earthquake,0.953782,0.949791,0.951782,239
+vit_b16_feature_extraction,ViT-B/16,Feature Extraction,Fire,0.990847,0.993119,0.991982,436
+vit_b16_feature_extraction,ViT-B/16,Feature Extraction,Flood,0.989879,0.974104,0.981928,502
+vit_b16_feature_extraction,ViT-B/16,Feature Extraction,Normal,0.958763,0.974843,0.966736,477
+vit_b16_fine_tuning,ViT-B/16,Fine-Tuning,Earthquake,1.0,0.962343,0.98081,239
+vit_b16_fine_tuning,ViT-B/16,Fine-Tuning,Fire,0.984163,0.997706,0.990888,436
+vit_b16_fine_tuning,ViT-B/16,Fine-Tuning,Flood,0.995984,0.988048,0.992,502
+vit_b16_fine_tuning,ViT-B/16,Fine-Tuning,Normal,0.979339,0.993711,0.986472,477

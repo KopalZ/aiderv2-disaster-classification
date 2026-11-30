@@ -1,0 +1,7 @@
+exp_id,architecture,arch_family,regime,best_epoch,epochs_run,best_val_macro_f1,test_accuracy,test_precision_macro,test_recall_macro,test_macro_f1,test_loss,training_time_sec,trainable_params,total_params,checkpoint_size_mb,inference_ms_per_image,initial_batch_size,batch_size_used,peak_vram_mb
+resnet50_feature_extraction,ResNet-50,CNN,Feature Extraction,15,15,0.942069,0.948609,0.948014,0.94276,0.945196,0.139864,677.08,8196,23516228,90.02,1.2767,64,64,488.29
+resnet50_fine_tuning,ResNet-50,CNN,Fine-Tuning,15,15,0.930706,0.937727,0.943144,0.931218,0.935755,0.155076,714.36,14972932,23516228,90.02,1.2853,64,64,966.86
+efficientnet_b0_feature_extraction,EfficientNet-B0,CNN,Feature Extraction,14,15,0.920734,0.927449,0.92204,0.92468,0.923303,0.237202,657.42,5124,4012672,15.6,0.8377,64,64,745.02
+efficientnet_b0_fine_tuning,EfficientNet-B0,CNN,Fine-Tuning,15,15,0.950243,0.952237,0.952726,0.947021,0.949716,0.163825,671.68,3160864,4012672,15.6,0.8,64,64,780.82
+vit_b16_feature_extraction,ViT-B/16,Vision Transformer,Feature Extraction,4,8,0.971078,0.975816,0.973317,0.972964,0.973107,0.074234,414.42,3076,85801732,327.37,2.8681,64,64,984.04
+vit_b16_fine_tuning,ViT-B/16,Vision Transformer,Fine-Tuning,11,15,0.98501,0.988513,0.989871,0.985452,0.987543,0.05199,858.24,14180356,85801732,327.37,2.8701,64,64,1646.97

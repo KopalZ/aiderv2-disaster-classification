@@ -1,0 +1,51 @@
+# Model checkpoints & weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Raw datasets & cleaned working image folders
+aiderv2-disaster-classification/
+aiderv2_cleaned/
+Train/
+Val/
+Test/
+data/raw/
+*.png
+!docs/figures/*.png
+!assets/representative_dataset_samples/*.png
+
+# Large output & snapshot archives
+*.zip
+*.tar.gz
+*.7z
+
+# Credentials, tokens, and environment secrets
+kaggle.json
+.kaggle/
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+
+# Python & Jupyter environments / caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# OS & temporary artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.antigravity*
